@@ -1,0 +1,102 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Output files - Don't commit large image files!
+*.tif
+*.tiff
+*.fits
+*.fit
+*.fts
+*.jpg
+*.jpeg
+*.png
+*.gif
+synthetic_training_data/
+train/
+output/
+outputs/
+test_output/
+
+# But DO commit example images (if small)
+!examples/*.png
+!examples/*.jpg
+!docs/images/*.png
+!docs/images/*.jpg
+
+# Metadata (generated files)
+*.json
+!requirements.json
+!package.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Model weights (if you add ML models later)
+*.h5
+*.ckpt
+*.pth
+*.pt
+*.weights
+
+# Large data files
+*.hdf5
+*.h5
+*.npy
+*.npz
+*.pkl
+*.pickle

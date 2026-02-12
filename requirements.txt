@@ -1,0 +1,21 @@
+# Core astronomical image generation
+galsim>=2.8.0
+
+# Scientific computing
+numpy>=1.20.0
+scipy>=1.7.0
+
+# Astronomy utilities
+astropy>=5.0.0
+
+# Image handling
+pillow>=9.0.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Optional but recommended for better performance
+# Uncomment if you want to use these:
+# opencv-python>=4.5.0  # For advanced image processing
+# scikit-image>=0.19.0  # Additional image processing tools
+# tqdm>=4.60.0          # Progress bars for batch processing
